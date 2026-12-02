@@ -89,4 +89,5 @@ wandb/
 .idea/
 .vscode/
 .DS_Store
+.csv
 Thumbs.db
